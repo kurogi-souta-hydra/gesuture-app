@@ -111,20 +111,28 @@ function detectGesture() {
       // 認識結果を表示
       if (gesture === "Closed_Fist") {
         result.textContent = "✊ グー";
+        document.body.style.backgroundColor = "#FF6B6B"; // 背景色の変更
       } else if (gesture === "Victory") {
         result.textContent = "✌️ チョキ";
+        document.body.style.backgroundColor = "#4D96FF"; // 背景色の変更
       } else if (gesture === "Open_Palm") {
         result.textContent = "✋ パー";
+        document.body.style.backgroundColor = "#6BCB77"; // 背景色の変更
       } else if (gesture === "Thumb_Up") {
         result.textContent = "👍 いいね";
+        document.body.style.backgroundColor = "#FFD93D"; // 背景色の変更
       } else if (gesture === "Thumb_Down") {
         result.textContent = "👎 よくない";
+        document.body.style.backgroundColor = "#845EC2"; // 背景色の変更
       } else if (gesture === "Pointing_Up") {
         result.textContent = "☝️ 人差し指";
+        document.body.style.backgroundColor = "#FF9F43"; // 背景色の変更
       } else if (gesture === "ILoveYou") {
         result.textContent = "🤟 I LOVE YOU";
+        document.body.style.backgroundColor = "#FF6FAE"; // 背景色の変更
       } else {
         result.textContent = gesture;
+        document.body.style.backgroundColor = ""; // 背景色のリセット
       }
 
 
