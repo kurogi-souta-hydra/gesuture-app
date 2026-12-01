@@ -109,7 +109,24 @@ function detectGesture() {
       const gesture = hand.categoryName;
 
       // 認識結果を表示
-      result.textContent = gesture;
+      if (gesture === "Closed_Fist") {
+        result.textContent = "✊ グー";
+      } else if (gesture === "Victory") {
+        result.textContent = "✌️ チョキ";
+      } else if (gesture === "Open_Palm") {
+        result.textContent = "✋ パー";
+      } else if (gesture === "Thumb_Up") {
+        result.textContent = "👍 いいね";
+      } else if (gesture === "Thumb_Down") {
+        result.textContent = "👎 よくない";
+      } else if (gesture === "Pointing_Up") {
+        result.textContent = "☝️ 人差し指";
+      } else if (gesture === "ILoveYou") {
+        result.textContent = "🤟 I LOVE YOU";
+      } else {
+        result.textContent = gesture;
+      }
+
 
       score.textContent =
         Math.round(hand.score * 100) + "%";
